@@ -1,9 +1,9 @@
 # Utvecklingsdagbok
 
-##Vad har jag gjort?
+## Vad har jag gjort?
 
-##Vad var svårt?
+## Vad var svårt?
 
-##Vad ska jag göra nästa gång?
+## Vad ska jag göra nästa gång?
 
 
