@@ -3,8 +3,10 @@
 # Utvecklingsdagbok
 
 ## Vad har jag gjort?
+Jag har gjort en skämt hemsida. En hemsida där olika skämt får rating och folk kan bestämma genom att lika.
 
 ## Vad var svårt?
+
 
 ## Vad ska jag göra nästa gång?
 
